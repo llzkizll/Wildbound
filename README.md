@@ -1,0 +1,2 @@
+# Wildbound
+Discord.gg/wildbound
